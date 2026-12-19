@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>PlayToHeal — Living Room &amp; Quest Fitness Multiplex (playtoheal.in)</title>
+    <meta
+      name="description"
+      content="PlayToHeal (playtoheal.in) is a browser-based subscription VR, AR, TV, and Floor Projection Fitness Multiplex with 13 active halls and zero app download."
+    />
+    <meta property="og:title" content="PlayToHeal — Living Room &amp; Quest Fitness Multiplex" />
+    <meta
+      property="og:description"
+      content="13 active fitness halls in your browser across HDMI TV, Floor Projection, and Meta Quest WebXR."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://playtoheal.in" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#2E5E4F" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="PlayToHeal" />
+
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#app-main">Skip to main content</a>
+
+    <div class="app-shell">
+      <header id="app-header" class="site-header"></header>
+      <main id="app-main" class="site-main" tabindex="-1"></main>
+      <footer id="app-footer" class="site-footer"></footer>
+    </div>
+
+    <div id="modal-root" class="modal-root" aria-live="polite"></div>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

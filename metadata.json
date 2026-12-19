@@ -1,0 +1,6 @@
+{
+  "name": "PlayToHeal",
+  "description": "playtoheal.in — Browser-based subscription VR & TV Fitness Multiplex across 13 active halls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

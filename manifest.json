@@ -1,0 +1,26 @@
+{
+  "name": "PlayToHeal — Fitness Multiplex",
+  "short_name": "PlayToHeal",
+  "description": "Website-based subscription VR, AR, TV & Floor Projection Fitness Multiplex at playtoheal.in.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6FBF8",
+  "theme_color": "#2E5E4F",
+  "categories": ["fitness", "health", "sports"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%23E5F5EE'/%3E%3Crect x='16' y='16' width='160' height='160' rx='34' fill='%23FFFFFF' stroke='%23C9E7D9' stroke-width='4'/%3E%3Cpath d='M56 124c0-32 22-56 44-56 16 0 26 9 26 21 0 13-11 21-25 21H74v18' fill='none' stroke='%232E5E4F' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='126' cy='68' r='10' fill='%237FB8A0'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23E5F5EE'/%3E%3Crect x='40' y='40' width='432' height='432' rx='92' fill='%23FFFFFF' stroke='%23C9E7D9' stroke-width='10'/%3E%3Cpath d='M150 332c0-86 58-150 116-150 44 0 70 24 70 56 0 36-30 56-68 56h-72v48' fill='none' stroke='%232E5E4F' stroke-width='30' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='338' cy='182' r='26' fill='%237FB8A0'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
